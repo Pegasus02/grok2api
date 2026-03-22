@@ -53,8 +53,14 @@ wrangler.ci.toml
 logs/
 *.log
 
+<<<<<<< HEAD
 # Data (runtime)
 data/
+=======
+# Data
+data/
+app/data/
+>>>>>>> upstream/main
 
 # Testing
 .pytest_cache/
@@ -63,6 +69,9 @@ htmlcov/
 
 # Project specific
 config.local.toml
+<<<<<<< HEAD
 
 # Local tooling
+=======
+>>>>>>> upstream/main
 .ace-tool/

@@ -3,7 +3,7 @@ main = "src/index.ts"
 compatibility_date = "2026-01-28"
 
 # Static assets (admin UI)
-assets = { directory = "./app/static", binding = "ASSETS" }
+assets = { directory = "./_public", binding = "ASSETS" }
 
 # Hard-pin execution closer to the US to make egress locality more stable.
 # Docs: https://developers.cloudflare.com/workers/platform/placement/
@@ -13,14 +13,12 @@ region = "aws:us-east-1"
 [[d1_databases]]
 binding = "DB"
 database_name = "grok2api"
-# Filled by CI / your first deployment bootstrap.
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "da34bddf-c2ed-4175-bc7e-a75a58e00ea2"
 migrations_dir = "migrations"
 
 [[kv_namespaces]]
 binding = "KV_CACHE"
-# Filled by CI / your first deployment bootstrap.
-id = "REPLACE_WITH_KV_NAMESPACE_ID"
+id = "68c46d062778478ca90ddd255a52d9bb"
 
 # Durable Objects migrations history:
 # - do-v1 created AutoRegisterJob (now removed)

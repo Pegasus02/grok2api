@@ -6,7 +6,7 @@ import time
 
 from fastapi import APIRouter, HTTPException
 
-from app.services.grok.model import ModelService
+from app.services.grok.services.model import ModelService
 
 
 router = APIRouter(tags=["Models"])
@@ -20,10 +20,15 @@ async def list_models():
         {
             "id": m.model_id,
             "object": "model",
+<<<<<<< HEAD
             "created": ts,
             "owned_by": "grok2api",
             "display_name": m.display_name,
             "description": m.description,
+=======
+            "created": 0,
+            "owned_by": "grok2api@chenyme",
+>>>>>>> upstream/main
         }
         for m in ModelService.list()
     ]
